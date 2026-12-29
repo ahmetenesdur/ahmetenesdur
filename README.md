@@ -41,8 +41,6 @@ Seven bug fixes merged in six Web3 projects since December 2026:
 | [LiteSVM #497](https://github.com/LiteSVM/litesvm/pull/497) | Error enums in the Node.js package had no members at run time. |
 | [python-hdwallet #162](https://github.com/hdwallet-io/python-hdwallet/pull/162) | Dogecoin and Namecoin private keys were exported with the wrong network prefix. |
 
-I work on these with AI agents. Chainpatch, my private workflow for it, reproduces a defect before any fix and has a second model review the patch; I read the diff and run the tests before I submit.
-
 Earlier: the [Starkzap SDK](https://github.com/keep-starknet-strange/starkzap/pulls?q=is%3Apr+author%3Aahmetenesdur) (gasToken option, ESM fix) and [Handy](https://github.com/cjpais/Handy/pull/582) (Turkish localization).
 
 ### Stack
